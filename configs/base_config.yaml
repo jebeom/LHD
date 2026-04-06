@@ -1,0 +1,80 @@
+device: 'cuda'
+
+# Environment Parameters
+image_size: 96
+goal_size: 16
+goal_bounds: [-0.8, 0.8, -0.8, 0.8]
+agent_bounds: [-1.0, 1.0, -1.0, 1.0]
+
+background_map: "assets/map/top_down_view_scene.png"
+
+mask_paths:
+  drop: "assets/mask/saved_mask_drop.csv"
+  conveyor: "assets/mask/saved_mask_conveyor.csv"
+  shelf: "assets/mask/saved_mask_shelfmap.csv"
+  room_horizontal: "assets/mask/saved_mask_roommaps_horizontal.csv"
+  room_vertical: "assets/mask/saved_mask_roommaps_vertical.csv"
+  ood: "assets/mask/saved_mask_ood.csv"
+  ood_empty: "assets/mask/saved_mask_ood_empty.csv"
+
+goal_configs:
+  3:
+    images:
+      - "assets/ref_image/clock.png"
+      - "assets/ref_image/green_apple.png"
+      - "assets/ref_image/green_apple.png"
+    prompts:
+      - "Move to the clock."
+      - "Move to the green apple."
+      - "Move to the green apple."
+  
+  6:
+    images:
+      - "assets/ref_image/blue_cup.png"
+      - "assets/ref_image/clock.png"
+      - "assets/ref_image/green_apple.png"
+      - "assets/ref_image/maple_leaf.png"
+      - "assets/ref_image/light_bulb.png"
+      - "assets/ref_image/green_apple.png"
+    prompts:
+      - "Move to the blue cup."
+      - "Move to the clock."
+      - "Move to the green apple."
+      - "Move to the maple leaf."
+      - "Move to the light bulb."
+      - "Move to the green apple."
+  
+  9:
+    images:
+      - "assets/ref_image/blue_cup.png"
+      - "assets/ref_image/clock.png"
+      - "assets/ref_image/green_apple.png"
+      - "assets/ref_image/maple_leaf.png"
+      - "assets/ref_image/yellow_banana.png"
+      - "assets/ref_image/light_bulb.png"
+      - "assets/ref_image/green_apple.png"
+      - "assets/ref_image/basketball.png"
+      - "assets/ref_image/soccer_ball.png"
+    prompts:
+      - "Move to the blue cup."
+      - "Move to the clock."
+      - "Move to the green apple."
+      - "Move to the maple leaf."
+      - "Move to the banana."
+      - "Move to the light bulb."
+      - "Move to the green apple."
+      - "Move to the basketball."
+      - "Move to the soccer ball."
+
+# Diffusion Model Parameters
+diffusion:
+  u0: 1
+  min_heat_step: 18
+  max_heat_step: 20000
+  noise_steps: 20
+  time_type: 'exp'
+
+# Model Architecture
+model:
+  dim_mults: [1, 2, 4, 8]
+  out_dim: 2

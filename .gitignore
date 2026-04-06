@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pth
+*.pt
+*.ckpt
+.vscode/
+*.ipynb
+heat_visualization_output/
+evaluation_results/
+evaluation_results_visual_shift(different_lighting)/
+runs/
+extras/scalability/scalability_results/
+extras/visual_shift/visual_shift_results/
+extras/ablation/ablation_results/
+extras/for_figure/

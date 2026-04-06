@@ -1,0 +1,79 @@
+# Model checkpoint paths (relative to project root)
+model_checkpoints:
+  drop:
+    3: "ckpt/drop/3goal.pt"
+    6: "ckpt/drop/6goal.pt"
+    9: "ckpt/drop/9goal.pt"
+  conveyor:
+    3: "ckpt/convey/3goal.pt"
+    6: "ckpt/convey/6goal.pt"
+    9: "ckpt/convey/9goal.pt"
+  shelf:
+    3: "ckpt/shelf/3goal.pt"
+    6: "ckpt/shelf/6goal.pt"
+    9: "ckpt/shelf/9goal.pt"
+  room:
+    3: "ckpt/room/3goal.pt"
+    6: "ckpt/room/6goal.pt"
+    9: "ckpt/room/9goal.pt"
+  ood:
+    3: "ckpt/ood/3goal.pt"
+    6: "ckpt/ood/6goal.pt"
+    9: "ckpt/ood/9goal.pt"
+
+# Evaluation parameters
+evaluation:
+  general_goal_tolerance_pixels: 4  
+  apple_tolerance_pixels: 8  
+  robot_diameter: 0.0555
+  position_comparison_tolerance: 1e-6  
+  obstacle_clearance_pixels: 5  
+  agent_initialization:
+    min_agent_distance: 0.2  
+    min_distance_to_goals: 0.05  
+  goal_generation:
+    min_distance_between_goals: 0.3  
+
+ood:
+  apple_fixed_position: [0.8, 0.0]  
+  goal_generation:
+    obstacle_clearance_pixels: 6  
+
+
+# Inference parameters
+inference:
+  epsilon: 0.00025
+  k1: 0.6
+  k2: 1.3
+  beta0: 25
+  beta_pow: 0.0
+  tau_coll: 0.16
+  anneal_iterations: 20
+
+# Obstacle variation parameters
+obstacle_variations:
+  num_variations: 48
+  seed: 42
+  scale_range: [0.9, 1.1]
+  offset_range_pixels: 3
+  min_obstacle_area_ratio: 0.005
+  
+  shelf:
+    scale_range: [0.9, 1.0]
+    num_special_variations: 4
+    special_vertical_offset: 20
+    crop_regions:  
+      - [10, 13, 23, 36]
+      - [83, 86, 23, 36]
+      - [10, 13, 60, 73]
+      - [83, 86, 60, 73]
+
+# Visualization parameters
+visualization:
+  background_size: 512 
+  start_dot_size: 14
+  end_dot_size: 14
+  fps: 50
+  repeat_frames: 3
+  agent_colors: ["red", "green", "blue", "orange", "purple", "cyan", "magenta", "yellow", "brown"]
+

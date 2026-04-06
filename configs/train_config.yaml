@@ -1,0 +1,30 @@
+# Training config
+training:
+  iterations: 40000
+  learning_rate: 0.0001
+  batch_size: 48
+  sample_num: 3
+  sample_goal: 1
+  save_interval: 1000
+
+tensorboard:
+  enabled: true
+  log_dir: './runs/multi_robot'
+
+map_configs:
+  default:
+    goal_generation:
+      min_distance: 0.1
+      obstacle_clearance_pixels: 5
+  
+  ood:
+    obstacle_generation:
+      function: "randgen_obstacle_mask"
+      kwargs: {}
+    goal_generation:
+      min_distance: 0.18
+      obstacle_clearance_pixels: 7
+
+checkpoint:
+  resume: false
+  resume_path: null

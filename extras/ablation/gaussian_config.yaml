@@ -1,0 +1,5 @@
+gaussian_ablation:
+  noise:
+    variance: 0.05  
+  inference:
+    step_size: 0.025  

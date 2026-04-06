@@ -1,0 +1,13 @@
+goal_generation:
+  min_distance: 0.1
+  obstacle_clearance_pixels: 6
+
+evaluation:
+  device: 'cuda' 
+  background_maps:  
+    - "extras/visual_shift/background/top_down_view_scene_light.png"
+    - "extras/visual_shift/background/top_down_view_scene_dark.png"
+    - "extras/visual_shift/background/top_down_view_cluttered_scene.png"
+    - "extras/visual_shift/background/top_down_view_scene_texture.png"
+  num_trials: 50  
+  seed: 10

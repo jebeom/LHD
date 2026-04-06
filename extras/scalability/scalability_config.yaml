@@ -1,0 +1,448 @@
+maps:
+  drop:
+    num_goals: 9
+    checkpoint_key: "drop"
+  conveyor:
+    num_goals: 9
+    checkpoint_key: "conveyor"
+  room:
+    num_goals: 9
+    checkpoint_key: "room"
+  shelf:
+    num_goals: 9
+    checkpoint_key: "shelf"
+
+scalability_configs:
+  drop:
+    15:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 2
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 2
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 2
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 1
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 1
+    20:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 2
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 2
+    25:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 3
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 3
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+    30:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 4
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 4
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 4
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 4
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 4
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+  
+  conveyor:
+    15:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 2
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 2
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 2
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 1
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 1
+    20:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 2
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 2
+    25:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 3
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 3
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+    30:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 4
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 4
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 4
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 4
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 4
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+  
+  room:
+    15:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 2
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 2
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 2
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 1
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 1
+    20:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 2
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 2
+    25:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 3
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 3
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+    30:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 4
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 4
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 4
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 4
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 4
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+  
+  shelf:
+    15:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 2
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 2
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 2
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 1
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 1
+    20:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 3
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 2
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 2
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 2
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 2
+    25:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 3
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 3
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 3
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 3
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 3
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+    30:
+      goal_distribution:
+        - prompt: "Move to the green apple."
+          image: "assets/ref_image/green_apple.png"
+          count: 4
+        - prompt: "Move to the blue cup."
+          image: "assets/ref_image/blue_cup.png"
+          count: 4
+        - prompt: "Move to the clock."
+          image: "assets/ref_image/clock.png"
+          count: 4
+        - prompt: "Move to the maple leaf."
+          image: "assets/ref_image/maple_leaf.png"
+          count: 4
+        - prompt: "Move to the banana."
+          image: "assets/ref_image/yellow_banana.png"
+          count: 4
+        - prompt: "Move to the light bulb."
+          image: "assets/ref_image/light_bulb.png"
+          count: 3
+        - prompt: "Move to the basketball."
+          image: "assets/ref_image/basketball.png"
+          count: 4
+        - prompt: "Move to the soccer ball."
+          image: "assets/ref_image/soccer_ball.png"
+          count: 3
+
+# Evaluation settings
+evaluation:
+  obstacle_variations: 12
+  position_variations: 10
+  seed: 42
+
+  agent_initialization:
+    min_agent_distance: 0.18        
+  
