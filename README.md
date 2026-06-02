@@ -113,4 +113,15 @@ We provide the code to validate our method in a high-fidelity simulation environ
 
 ## Citation
 
-TBD
+```bibtex
+@ARTICLE{chae2026multi,
+	author={Chae, Jebeom and Chang, Junwoo and Yeom, Seungho and Kim, Yujin and Choi, Jongeun},
+	journal={IEEE Robotics and Automation Letters},
+	title={Multi-Robot Motion Planning From Vision and Language Using Heat-Inspired Diffusion},
+	year={2026},
+	volume={11},
+	number={6},
+	pages={7118-7125},
+	doi={10.1109/LRA.2026.3685932}
+}
+```
