@@ -1,7 +1,8 @@
 <div align="center">
 
-# Multi-Robot Motion Planning from Vision and Language using Heat-inspired Diffusion
+# Multi-Robot Motion Planning from Vision and Language using Heat-Inspired Diffusion
 
+[![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-11488547-00629B?logo=ieee&labelColor=555555)](https://ieeexplore.ieee.org/abstract/document/11488547)
 [![arXiv](https://img.shields.io/badge/arXiv-2512.13090-b31b1b?logo=arxiv&labelColor=555555)](https://arxiv.org/abs/2512.13090)
 [![Project Page](https://img.shields.io/badge/Project_Page-Website-7ea629?logo=googlechrome&labelColor=555555)](https://jebeom.github.io/lhd_project_page/)
 
