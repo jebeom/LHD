@@ -1,6 +1,6 @@
 <div align="center">
 
-# Multi-Robot Motion Planning from Vision and Language using Heat-inspired Diffusion
+# Multi-Robot Motion Planning from Vision and Language using Heat-Inspired Diffusion
 
 ### 🤖 Isaac Simulation Setup
 
